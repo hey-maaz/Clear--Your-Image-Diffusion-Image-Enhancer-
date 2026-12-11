@@ -1,5 +1,5 @@
 ---
-title: ClearView
+title:Clear-Your-Image
 emoji: 🔍
 colorFrom: blue
 colorTo: gray
@@ -30,5 +30,5 @@ Any GPU host works (RunPod, Modal, AWS g4dn, Render GPU): build the Dockerfile a
 - `MAX_INPUT_SIDE` (default 384): longest input side in px. Output is 4x. Raise only if you have 16 GB+ VRAM.
 - `MODEL_ID`: swap in another x4 upscaler checkpoint.
 
-## Notes
-Diffusion models invent plausible detail, so results are not a forensic restoration. Say so on your site.
+## Notesels invent plausible detail, so results are not a forensic restoration. Say so on your site.
+Diffusion mod
